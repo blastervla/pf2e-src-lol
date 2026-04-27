@@ -1,0 +1,418 @@
+{
+  "resources": [
+    {
+      "id": "sun_orchid_poultice__lol_",
+      "name": "Sun Orchid Poultice",
+      "path": "resources/item_sun_orchid_poultice_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.062326+00:00"
+    },
+    {
+      "id": "lesser_vaccine__lol_",
+      "name": "Lesser Vaccine",
+      "path": "resources/item_lesser_vaccine_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.063409+00:00"
+    },
+    {
+      "id": "mountain_to_the_sky__lol_",
+      "name": "Mountain To the Sky",
+      "path": "resources/item_mountain_to_the_sky_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.058354+00:00"
+    },
+    {
+      "id": "high_grade_sovereign_steel_armor__lol_",
+      "name": "High-grade Sovereign Steel Armor",
+      "path": "resources/armor_high_grade_sovereign_steel_armor_lol.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_medical_researcher__lol_",
+      "name": "Medical Researcher",
+      "path": "resources/feat_medical_researcher_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_vigil_s_walls_rise_anew__lol_",
+      "name": "Vigil's Walls Rise Anew!",
+      "path": "resources/feat_vigil_s_walls_rise_anew!_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_artokus_s_fire__lol_",
+      "name": "Artokus's Fire",
+      "path": "resources/feat_artokus_s_fire_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "achaekeks_clutch__lol_",
+      "name": "Achaekek's Clutch",
+      "path": "resources/spell_achaekek_s_clutch_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lesser_addiction_suppressant__lol_",
+      "name": "Lesser Addiction Suppressant",
+      "path": "resources/item_lesser_addiction_suppressant_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.052249+00:00"
+    },
+    {
+      "id": "feat_elude_the_divine__lol_",
+      "name": "Elude the Divine",
+      "path": "resources/feat_elude_the_divine_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_addiction_suppressant__lol_",
+      "name": "Greater Addiction Suppressant",
+      "path": "resources/item_greater_addiction_suppressant_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.052630+00:00"
+    },
+    {
+      "id": "celestial_peach_rejuvenation__lol_",
+      "name": "Celestial Peach (Rejuvenation)",
+      "path": "resources/item_celestial_peach_rejuvenation_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.055456+00:00"
+    },
+    {
+      "id": "lovers_ink__lol_",
+      "name": "Lovers' Ink",
+      "path": "resources/item_lovers_ink_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.058113+00:00"
+    },
+    {
+      "id": "honeyscent__lol_",
+      "name": "Honeyscent",
+      "path": "resources/item_honeyscent_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.057455+00:00"
+    },
+    {
+      "id": "feat_achaekek_s_grip__lol_",
+      "name": "Achaekek's Grip",
+      "path": "resources/feat_achaekek_s_grip_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_fading__lol_",
+      "name": "Fading",
+      "path": "resources/feat_fading_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "glacial_heart__lol_",
+      "name": "Glacial Heart",
+      "path": "resources/spell_glacial_heart_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "bright_lion__lol_",
+      "name": "Bright Lion",
+      "path": "resources/archetype_bright_lion_lol.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "lesser_starshot_arrow__lol_",
+      "name": "Lesser Starshot Arrow",
+      "path": "resources/item_lesser_starshot_arrow_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.061815+00:00"
+    },
+    {
+      "id": "feat_wish_alchemy__lol_",
+      "name": "Wish Alchemy",
+      "path": "resources/feat_wish_alchemy_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rebounding_barrier__lol_",
+      "name": "Rebounding Barrier",
+      "path": "resources/spell_rebounding_barrier_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_azaersi_s_roads__lol_",
+      "name": "Azaersi's Roads",
+      "path": "resources/feat_azaersi_s_roads_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_rescuer_s_press__lol_",
+      "name": "Rescuer's Press",
+      "path": "resources/feat_rescuer_s_press_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "standard_grade_sovereign_steel_armor__lol_",
+      "name": "Standard-grade Sovereign Steel Armor",
+      "path": "resources/armor_standard_grade_sovereign_steel_armor_lol.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "moderate_vaccine__lol_",
+      "name": "Moderate Vaccine",
+      "path": "resources/item_moderate_vaccine_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.063611+00:00"
+    },
+    {
+      "id": "feat_sun_s_fury__lol_",
+      "name": "Sun's Fury",
+      "path": "resources/feat_sun_s_fury_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "all_is_one_one_is_all__lol_",
+      "name": "All Is One, One Is All",
+      "path": "resources/spell_all_is_one,_one_is_all_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "major_addiction_suppressant__lol_",
+      "name": "Major Addiction Suppressant",
+      "path": "resources/item_major_addiction_suppressant_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.052821+00:00"
+    },
+    {
+      "id": "aromatic_lure__lol_",
+      "name": "Aromatic Lure",
+      "path": "resources/spell_aromatic_lure_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sovereign_steel_chunk__lol_",
+      "name": "Sovereign Steel Chunk",
+      "path": "resources/item_sovereign_steel_chunk_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.059743+00:00"
+    },
+    {
+      "id": "alchemical_atomizer__lol_",
+      "name": "Alchemical Atomizer",
+      "path": "resources/item_alchemical_atomizer_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.053151+00:00"
+    },
+    {
+      "id": "blade_of_the_black_sovereign__lol_",
+      "name": "Blade of the Black Sovereign",
+      "path": "resources/item_blade_of_the_black_sovereign_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.055034+00:00"
+    },
+    {
+      "id": "plasma_hype__lol_",
+      "name": "Plasma Hype",
+      "path": "resources/item_plasma_hype_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.058855+00:00"
+    },
+    {
+      "id": "feat_warding_light__lol_",
+      "name": "Warding Light",
+      "path": "resources/feat_warding_light_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spirit_object__lol_",
+      "name": "Spirit Object",
+      "path": "resources/spell_spirit_object_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "swamp_lily_quilt__lol_",
+      "name": "Swamp Lily Quilt",
+      "path": "resources/item_swamp_lily_quilt_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.062641+00:00"
+    },
+    {
+      "id": "feat_bright_lion_dedication__lol_",
+      "name": "Bright Lion Dedication",
+      "path": "resources/feat_bright_lion_dedication_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "minor_vaccine__lol_",
+      "name": "Minor Vaccine",
+      "path": "resources/item_minor_vaccine_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.063212+00:00"
+    },
+    {
+      "id": "suns_fury__lol_",
+      "name": "Sun's Fury",
+      "path": "resources/spell_sun_s_fury_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "moderate_addiction_suppressant__lol_",
+      "name": "Moderate Addiction Suppressant",
+      "path": "resources/item_moderate_addiction_suppressant_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.052444+00:00"
+    },
+    {
+      "id": "feat_janatimo_s_lessons__lol_",
+      "name": "Janatimo's Lessons",
+      "path": "resources/feat_janatimo_s_lessons_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "palm_crossbow__lol_",
+      "name": "Palm Crossbow",
+      "path": "resources/item_palm_crossbow_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.058557+00:00"
+    },
+    {
+      "id": "feat_vernai_training__lol_",
+      "name": "Vernai Training",
+      "path": "resources/feat_vernai_training_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lesser_applereed_mutagen__lol_",
+      "name": "Lesser Applereed Mutagen",
+      "path": "resources/item_lesser_applereed_mutagen_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.053438+00:00"
+    },
+    {
+      "id": "high_grade_sovereign_steel_weapon__lol_",
+      "name": "High-grade Sovereign Steel Weapon",
+      "path": "resources/item_high_grade_sovereign_steel_weapon_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.061611+00:00"
+    },
+    {
+      "id": "unending_youth__lol_",
+      "name": "Unending Youth",
+      "path": "resources/item_unending_youth_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.062964+00:00"
+    },
+    {
+      "id": "standard_grade_sovereign_steel_object__lol_",
+      "name": "Standard-grade Sovereign Steel Object",
+      "path": "resources/item_standard_grade_sovereign_steel_object_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.060708+00:00"
+    },
+    {
+      "id": "vestige_lenses__lol_",
+      "name": "Vestige Lenses",
+      "path": "resources/item_vestige_lenses_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.063897+00:00"
+    },
+    {
+      "id": "halcyon_infusion__lol_",
+      "name": "Halcyon Infusion",
+      "path": "resources/spell_halcyon_infusion_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shall_not_falter_shall_not_rout__lol_",
+      "name": "Shall Not Falter, Shall Not Rout",
+      "path": "resources/spell_shall_not_falter,_shall_not_rout_lol.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ruby_string__lol_",
+      "name": "Ruby String",
+      "path": "resources/item_ruby_string_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.059147+00:00"
+    },
+    {
+      "id": "hype__lol_",
+      "name": "Hype",
+      "path": "resources/item_hype_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.057651+00:00"
+    },
+    {
+      "id": "fiendish_teleportation__lol_",
+      "name": "Fiendish Teleportation",
+      "path": "resources/item_fiendish_teleportation_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.057132+00:00"
+    },
+    {
+      "id": "celestial_peach_life__lol_",
+      "name": "Celestial Peach (Life)",
+      "path": "resources/item_celestial_peach_life_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.055802+00:00"
+    },
+    {
+      "id": "greater_starshot_arrow__lol_",
+      "name": "Greater Starshot Arrow",
+      "path": "resources/item_greater_starshot_arrow_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.062027+00:00"
+    },
+    {
+      "id": "lol",
+      "name": "source_lol",
+      "path": "resources/source_source_lol.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_prayer_attack__lol_",
+      "name": "Prayer Attack",
+      "path": "resources/feat_prayer_attack_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "infernal_health__lol_",
+      "name": "Infernal Health",
+      "path": "resources/item_infernal_health_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.057874+00:00"
+    },
+    {
+      "id": "deepdread_claw__lol_",
+      "name": "Deepdread Claw",
+      "path": "resources/item_deepdread_claw_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.056491+00:00"
+    },
+    {
+      "id": "moderate_applereed_mutagen__lol_",
+      "name": "Moderate Applereed Mutagen",
+      "path": "resources/item_moderate_applereed_mutagen_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.053890+00:00"
+    },
+    {
+      "id": "greater_applereed_mutagen__lol_",
+      "name": "Greater Applereed Mutagen",
+      "path": "resources/item_greater_applereed_mutagen_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.054255+00:00"
+    },
+    {
+      "id": "feat_paragon_battle_medicine__lol_",
+      "name": "Paragon Battle Medicine",
+      "path": "resources/feat_paragon_battle_medicine_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shall_not_falter_shall_not_rout__lol_",
+      "name": "Shall Not Falter, Shall Not Rout",
+      "path": "resources/feat_shall_not_falter,_shall_not_rout_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clockwork_recorder__lol_",
+      "name": "Clockwork Recorder",
+      "path": "resources/item_clockwork_recorder_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.056095+00:00"
+    },
+    {
+      "id": "standard_grade_sovereign_steel_weapon__lol_",
+      "name": "Standard-grade Sovereign Steel Weapon",
+      "path": "resources/item_standard_grade_sovereign_steel_weapon_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.061397+00:00"
+    },
+    {
+      "id": "sovereign_steel_ingot__lol_",
+      "name": "Sovereign Steel Ingot",
+      "path": "resources/item_sovereign_steel_ingot_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.060268+00:00"
+    },
+    {
+      "id": "diluted_hype__lol_",
+      "name": "Diluted Hype",
+      "path": "resources/item_diluted_hype_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.056738+00:00"
+    },
+    {
+      "id": "high_grade_sovereign_steel_object__lol_",
+      "name": "High-grade Sovereign Steel Object",
+      "path": "resources/item_high_grade_sovereign_steel_object_lol.rpg",
+      "updated_at": "2026-04-20T18:19:34.061185+00:00"
+    },
+    {
+      "id": "feat_flamboyant_cruelty__lol_",
+      "name": "Flamboyant Cruelty",
+      "path": "resources/feat_flamboyant_cruelty_lol.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}

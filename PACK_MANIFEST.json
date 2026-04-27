@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-lol",
+    "title": "PF2e Source: Lost Omens: Legends",
+    "description": "PF2e content pack for source Lost Omens: Legends.",
+    "sources": [
+      "lol"
+    ]
+  },
+  "counts": {
+    "resource_instances": 68,
+    "source_instances": 1
+  }
+}
